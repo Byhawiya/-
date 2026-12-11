@@ -3,7 +3,6 @@
   // Если посетитель ещё не запускал загрузчик, пробуем оригинал Postimages, затем показываем локальный preview.
   const artistImages = ["assets/portfolio/IMG-20261211-WA0059.jpg", "assets/portfolio/IMG-20261211-WA0060.jpg", "assets/portfolio/IMG-20261211-WA0061.jpg", "assets/portfolio/IMG-20261211-WA0062.jpg", "assets/portfolio/IMG-20261211-WA0063.jpg", "assets/portfolio/IMG-20261211-WA0064.jpg", "assets/portfolio/IMG-20261211-WA0065.jpg", "assets/portfolio/IMG-20261211-WA0066.jpg", "assets/portfolio/IMG-20261211-WA0067.jpg", "assets/portfolio/IMG-20261211-WA0068.jpg", "assets/portfolio/IMG-20261211-WA0069.jpg", "assets/portfolio/IMG-20261211-WA0070(1).jpg", "assets/portfolio/IMG-20261211-WA0071(1).jpg", "assets/portfolio/IMG-20261211-WA0072.jpg", "assets/portfolio/IMG-20261211-WA0073(1).jpg", "assets/portfolio/IMG-20261211-WA0074.jpg", "assets/portfolio/IMG-20261211-WA0075(1).jpg", "assets/portfolio/IMG-20261211-WA0076.jpg", "assets/portfolio/IMG-20261211-WA0077(1).jpg", "assets/portfolio/IMG-20261211-WA0078.jpg", "assets/portfolio/IMG-20261211-WA0079(1).jpg", "assets/portfolio/IMG-20261211-WA0080.jpg", "assets/portfolio/IMG-20261211-WA0081.jpg", "assets/portfolio/IMG-20261211-WA0082.jpg", "assets/portfolio/IMG-20261211-WA0083.jpg", "assets/portfolio/IMG-20261211-WA0084.jpg", "assets/portfolio/IMG-20261211-WA0085.jpg", "assets/portfolio/IMG-20261211-WA0086.jpg", "assets/portfolio/IMG-20261211-WA0087.jpg", "assets/portfolio/IMG-20261211-WA0088.jpg", "assets/portfolio/IMG-20261211-WA0089.jpg", "assets/portfolio/IMG-20261211-WA0090.jpg", "assets/portfolio/IMG-20261211-WA0091.jpg", "assets/portfolio/IMG-20261211-WA0092.jpg", "assets/portfolio/IMG-20261211-WA0093.jpg", "assets/portfolio/IMG-20261211-WA0094.jpg", "assets/portfolio/IMG-20261211-WA0095.jpg", "assets/portfolio/IMG-20261211-WA0096.jpg"];
   const artistOriginals = ["https://i.postimg.cc/tJg9t4Wv/IMG-20261211-WA0059.jpg","https://i.postimg.cc/3Nw3Cx2H/IMG-20261211-WA0060.jpg","https://i.postimg.cc/6qQBLpC4/IMG-20261211-WA0061.jpg","https://i.postimg.cc/769x22Jy/IMG-20261211-WA0062.jpg","https://i.postimg.cc/3Nw3Cx2y/IMG-20261211-WA0063.jpg","https://i.postimg.cc/D0z7dw1n/IMG-20261211-WA0064.jpg","https://i.postimg.cc/hv3cCR0j/IMG-20261211-WA0065.jpg","https://i.postimg.cc/Rh0vQZK2/IMG-20261211-WA0066.jpg","https://i.postimg.cc/fygDHQvW/IMG-20261211-WA0067.jpg","https://i.postimg.cc/SRKm7xc4/IMG-20261211-WA0068.jpg","https://i.postimg.cc/HnPdS1tj/IMG-20261211-WA0069.jpg","https://i.postimg.cc/d30JmVrx/IMG-20261211-WA0070(1).jpg","https://i.postimg.cc/6q1tHxhq/IMG-20261211-WA0071(1).jpg","https://i.postimg.cc/x8d9y1L0/IMG-20261211-WA0072.jpg","https://i.postimg.cc/1XYsW1Kf/IMG-20261211-WA0073(1).jpg","https://i.postimg.cc/5ytfq28d/IMG-20261211-WA0074.jpg","https://i.postimg.cc/fygDHQvS/IMG-20261211-WA0075(1).jpg","https://i.postimg.cc/D0z7dw1w/IMG-20261211-WA0076.jpg","https://i.postimg.cc/Y0yMXBxG/IMG-20261211-WA0077(1).jpg","https://i.postimg.cc/NF0Q7jmP/IMG-20261211-WA0078.jpg","https://i.postimg.cc/qqZ4mHG3/IMG-20261211-WA0079(1).jpg","https://i.postimg.cc/HnLT4kbs/IMG-20261211-WA0080.jpg","https://i.postimg.cc/6q1tHxhG/IMG-20261211-WA0081.jpg","https://i.postimg.cc/8cCTBzM2/IMG-20261211-WA0082.jpg","https://i.postimg.cc/cC50DGc3/IMG-20261211-WA0083.jpg","https://i.postimg.cc/90fctQyz/IMG-20261211-WA0084.jpg","https://i.postimg.cc/FznNPXx3/IMG-20261211-WA0085.jpg","https://i.postimg.cc/ZnqJF5p1/IMG-20261211-WA0086.jpg","https://i.postimg.cc/D0YnC3cs/IMG-20261211-WA0087.jpg","https://i.postimg.cc/L5smB8j5/IMG-20261211-WA0088.jpg","https://i.postimg.cc/C56Svp4j/IMG-20261211-WA0089.jpg","https://i.postimg.cc/mkrTNg7s/IMG-20261211-WA0090.jpg","https://i.postimg.cc/SRtkZbG7/IMG-20261211-WA0091.jpg","https://i.postimg.cc/0jN9dy7z/IMG-20261211-WA0092.jpg","https://i.postimg.cc/tJmprGzz/IMG-20261211-WA0093.jpg","https://i.postimg.cc/sx239g7L/IMG-20261211-WA0094.jpg","https://i.postimg.cc/FznNPXxZ/IMG-20261211-WA0095.jpg","https://i.postimg.cc/vTmGLZ5c/IMG-20261211-WA0096.jpg"];
-  const previewImages = ['assets/demo-storybook.jpg','assets/demo-giftbox.jpg','assets/demo-bedroom.jpg','assets/demo-stationery.jpg'];
   // Shared clamp helper must be declared before the first scroll-gallery update.
   const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
   const previewedImages = new WeakSet();
@@ -13,8 +12,7 @@
     const safeIndex = ((index % artistImages.length) + artistImages.length) % artistImages.length;
     const candidates = [
       { src: artistImages[safeIndex], source: 'local' },
-      { src: artistOriginals[safeIndex], source: 'online' },
-      { src: previewImages[safeIndex % previewImages.length], source: 'preview' }
+      { src: artistOriginals[safeIndex], source: 'online' }
     ].filter(item => item.src);
     img.alt = altText || `Работа Hawiya ${safeIndex + 1}`;
     img.classList.remove('is-preview-image', 'image-loaded', 'image-unavailable');
@@ -66,11 +64,34 @@
   };
   // Use actual portfolio images in every visual demo, not only in the full grid.
   bindArtistGroup('.hero-scene-photo', 0, 'Работа Hawiya на главной странице');
-  bindArtistGroup('.opening-art-card img', 0, 'Избранная работа Hawiya');
   bindArtistGroup('.about-main-photo', 6, 'Авторская иллюстрация Hawiya');
-  bindArtistGroup('.service-card .service-art img', 0, 'Авторская иллюстрация Hawiya');
-  bindArtistGroup('.book-object img', 4, 'Иллюстрация Hawiya на обложке');
-  bindArtistGroup('.mockup-card .mockup-product img', 12, 'Работа Hawiya на 3D-макете');
+  // Assign each example by its subject, rather than its position in the file list.
+  const serviceExamples = [
+    ['.service-book img', 8, 'Обложка книги «В доме юной мусульманки»'],
+    ['.service-pack img', 7, 'Готовая подарочная коробка с иллюстрациями'],
+    ['.service-print img', 30, 'Набор авторских наклеек'],
+    ['.service-author img', 31, 'Авторская иллюстрация интерьера']
+  ];
+  serviceExamples.forEach(([selector, index, alt]) => setArtistImage(document.querySelector(selector), index, alt));
+  const bookExamples = [
+    [8, 'Детская книга'],
+    [12, 'Иллюстрированная обложка'],
+    [18, 'Книжная обложка'],
+    [20, 'Обложка с морским пейзажем']
+  ];
+  document.querySelectorAll('.book-object').forEach((book, index) => {
+    const [imageIndex, title] = bookExamples[index];
+    setArtistImage(book.querySelector('img'), imageIndex, title);
+    book.querySelector('.book-label').textContent = title;
+    book.setAttribute('aria-label', 'Открыть: ' + title);
+    book.dataset.category = 'Книги';
+  });
+  const mockupExamples = [
+    ['.mockup-box img', 0, 'Развёртка праздничной коробки'],
+    ['.mockup-book img', 8, 'Обложка детской книги'],
+    ['.mockup-bag img', 2, 'Оформление подарочного пакета']
+  ];
+  mockupExamples.forEach(([selector, index, alt]) => setArtistImage(document.querySelector(selector), index, alt));
   bindArtistGroup('.hero-artwork-photo', 16, 'Избранная работа Hawiya');
   bindArtistGroup('.about-artwork-photo', 17, 'Авторская работа Hawiya');
   bindArtistGroup('.principles-artwork-photo', 18, 'Работа из портфолио Hawiya');
@@ -163,19 +184,6 @@
   document.querySelector('#workPrev')?.addEventListener('click', () => selectWork(selectedWork - 1));
   document.querySelector('#workNext')?.addEventListener('click', () => selectWork(selectedWork + 1));
   workSlider?.addEventListener('input', () => selectWork(Number(workSlider.value)));
-  // Избранные карточки в объёмной ленте используют локальные оригиналы.
-  document.querySelectorAll('.archive-card').forEach((card, index) => {
-    const img = card.querySelector('img');
-    if (img && artistImages[index]) setArtistImage(img, index, `Работа Hawiya ${index + 1}`);
-    card.dataset.title = `Избранная работа ${String(index + 1).padStart(2, '0')}`;
-    card.dataset.description = 'Избранная иллюстрация из портфолио Hawiya.';
-  });
-  // Первые развороты книги также используют реальные изображения.
-  ['#flipRightImage','#flipFrontImage','#flipBackImage'].forEach((selector, index) => {
-    const img = document.querySelector(selector);
-    if (img && artistImages[index]) setArtistImage(img, index, `Иллюстрация Hawiya, страница ${index + 1}`);
-  });
-
   const menuToggle = document.querySelector('.menu-toggle');
   const nav = document.querySelector('.main-nav');
   menuToggle?.addEventListener('click', () => {
@@ -193,9 +201,6 @@
   const modalTitle = document.querySelector('#modal-title');
   const modalDescription = document.querySelector('#modal-description');
   const modalCategory = document.querySelector('#modal-category');
-  const modalGoal = document.querySelector('#modal-goal');
-  const modalProcess = document.querySelector('#modal-process');
-  const modalResult = document.querySelector('#modal-result');
   const modalNote = document.querySelector('#modal-note');
   const openModal = (card) => {
     const img = card.querySelector('img');
@@ -208,10 +213,8 @@
     const categoryNames = { books: 'Книги', packaging: 'Упаковка', illustration: 'Иллюстрация', print: 'Печатная продукция' };
     const category = categoryNames[rawCategory] || rawCategory;
     modalCategory.textContent = category;
-    modalGoal.textContent = card.dataset.goal || `Показать идею проекта в категории «${category.toLowerCase()}» и передать его настроение через иллюстрацию.`;
-    modalProcess.textContent = card.dataset.process || 'Подбор композиции, цвета и деталей; подготовка графики и её размещение на демонстрационном носителе.';
-    modalResult.textContent = card.dataset.result || 'Наглядная презентация идеи. В итоговом портфолио здесь можно рассказать о готовом проекте и его применении.';
-    modalNote.textContent = 'На карточке показана реальная работа из галереи Hawiya. Объёмная подача — визуальный пример того, как иллюстрация может смотреться на носителе.';
+    document.querySelector('.case-study-grid').hidden = true;
+    modalNote.textContent = 'Работа из портфолио Hawiya.';
     modal.classList.add('open');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -226,7 +229,7 @@
   document.querySelectorAll('.mockup-card').forEach(card => card.addEventListener('click', () => openModal(card)));
   document.querySelectorAll('.book-object').forEach(book => book.addEventListener('click', () => {
     book.dataset.title = book.querySelector('.book-label')?.textContent?.trim() || 'Книжная иллюстрация';
-    book.dataset.description = 'Работа из галереи Hawiya показана на объёмной книжной обложке. Это визуальный пример того, как иллюстрация может выглядеть на готовом носителе.';
+    book.dataset.description = 'Книжный проект из портфолио Hawiya.';
     openModal(book);
   }));
   document.querySelector('.modal-close')?.addEventListener('click', closeModal);
@@ -245,31 +248,6 @@
       if (show) card.classList.add('visible');
     });
   }));
-
-  // Scroll-synchronized camera movement for the first gallery, inspired by a calm editorial 3D showcase.
-  const openingWall = document.querySelector('#openingGalleryWall');
-  const openingCards = [...document.querySelectorAll('.opening-art-card')];
-  let openingRaf = 0;
-  const updateOpeningWall = () => {
-    openingRaf = 0;
-    if (!openingWall || !openingCards.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const rect = openingWall.getBoundingClientRect();
-    const progress = clamp((window.innerHeight - rect.top) / (window.innerHeight + rect.height), 0, 1);
-    openingCards.forEach((card, index) => {
-      const side = index - (openingCards.length - 1) / 2;
-      const wave = Math.sin(progress * Math.PI * 2.2 + index * .72);
-      const y = wave * 10 + (progress - .5) * side * 8;
-      const rotateY = side * 3.2 + wave * 2.2;
-      const rotateZ = side * 1.1 + wave * .6;
-      card.style.transform = `perspective(1100px) translateY(${y}px) rotateY(${rotateY}deg) rotateZ(${rotateZ}deg)`;
-    });
-  };
-  const requestOpeningUpdate = () => {
-    if (!openingRaf) openingRaf = requestAnimationFrame(updateOpeningWall);
-  };
-  window.addEventListener('scroll', requestOpeningUpdate, { passive: true });
-  window.addEventListener('resize', requestOpeningUpdate, { passive: true });
-  updateOpeningWall();
 
   // Scroll reveals and the soft ink-like image bloom.
   const revealItems = document.querySelectorAll('.reveal');
@@ -309,72 +287,6 @@
   } else {
     revealItems.forEach(item => item.classList.add('visible'));
     inkItems.forEach(item => item.classList.add('ink-open'));
-  }
-
-  // Curved, scroll-driven 3D archive: cards travel forward as the visitor scrolls.
-  const archiveScroll = document.querySelector('#archiveScroll');
-  const archiveStage = document.querySelector('#archiveStage');
-  const archiveCards = [...document.querySelectorAll('.archive-card')];
-  const archiveCurrent = document.querySelector('#archiveCurrent');
-  const archiveProgress = document.querySelector('#archiveProgress');
-  const archivePrev = document.querySelector('#archivePrev');
-  const archiveNext = document.querySelector('#archiveNext');
-  let archiveIndex = 0;
-  let archiveRaf = 0;
-  const drawArchive = (value) => {
-    if (!archiveCards.length) return;
-    archiveIndex = clamp(value, 0, archiveCards.length - 1);
-    const mobile = window.matchMedia('(max-width: 620px)').matches;
-    const gap = mobile ? Math.min(window.innerWidth * .48, 132) : Math.min(window.innerWidth * .235, 285);
-    archiveCards.forEach((card, index) => {
-      const offset = index - archiveIndex;
-      const distance = Math.abs(offset);
-      const x = offset * gap;
-      const z = -distance * (mobile ? 70 : 105);
-      const rotateY = offset * (mobile ? -17 : -19);
-      const rotateZ = offset * (mobile ? -1.5 : -2.2);
-      const scale = Math.max(.69, 1 - distance * (mobile ? .105 : .095));
-      const opacity = Math.max(.12, 1 - distance * (mobile ? .24 : .22));
-      card.style.transform = `translate(-50%, -50%) translateX(${x}px) translateZ(${z}px) rotateY(${rotateY}deg) rotateZ(${rotateZ}deg) scale(${scale})`;
-      card.style.opacity = String(opacity);
-      card.style.zIndex = String(20 - Math.round(distance * 2));
-      card.style.filter = distance > 1.8 ? 'saturate(.72)' : 'none';
-      card.classList.toggle('is-current', distance < .45);
-      card.setAttribute('aria-label', `${card.dataset.title}, ${index + 1} из ${archiveCards.length}. Нажмите, чтобы открыть`);
-      card.setAttribute('aria-current', distance < .45 ? 'true' : 'false');
-    });
-    if (archiveCurrent) archiveCurrent.textContent = String(Math.round(archiveIndex) + 1).padStart(2, '0');
-    if (archiveProgress) archiveProgress.style.width = `${((archiveIndex + 1) / archiveCards.length) * 100}%`;
-  };
-  if (archiveCards.length) {
-    drawArchive(0);
-    archiveCards.forEach((card, index) => card.addEventListener('click', () => {
-      if (Math.abs(index - archiveIndex) > .42) drawArchive(index);
-      else openModal(card);
-    }));
-    archivePrev?.addEventListener('click', () => drawArchive(Math.round(archiveIndex) - 1));
-    archiveNext?.addEventListener('click', () => drawArchive(Math.round(archiveIndex) + 1));
-    let touchStartX = 0;
-    archiveStage?.addEventListener('touchstart', event => { touchStartX = event.changedTouches[0].clientX; }, { passive: true });
-    archiveStage?.addEventListener('touchend', event => { const delta = event.changedTouches[0].clientX - touchStartX; if (Math.abs(delta) > 42) drawArchive(Math.round(archiveIndex) + (delta < 0 ? 1 : -1)); }, { passive: true });
-    archiveStage?.addEventListener('keydown', event => {
-      if (event.key === 'ArrowLeft') drawArchive(Math.round(archiveIndex) - 1);
-      if (event.key === 'ArrowRight') drawArchive(Math.round(archiveIndex) + 1);
-    });
-    const updateArchiveFromScroll = () => {
-      archiveRaf = 0;
-      if (!archiveScroll) return;
-      const rect = archiveScroll.getBoundingClientRect();
-      const scrollable = Math.max(1, archiveScroll.offsetHeight - (archiveScroll.querySelector('.archive-sticky')?.offsetHeight || window.innerHeight));
-      const progress = clamp((-rect.top) / scrollable, 0, 1);
-      drawArchive(progress * (archiveCards.length - 1));
-    };
-    const requestArchiveUpdate = () => {
-      if (!archiveRaf) archiveRaf = requestAnimationFrame(updateArchiveFromScroll);
-    };
-    window.addEventListener('scroll', requestArchiveUpdate, { passive: true });
-    window.addEventListener('resize', requestArchiveUpdate);
-    requestArchiveUpdate();
   }
 
   // Book covers gently tilt with pointer movement; touch users get the layered default view.
@@ -417,10 +329,10 @@
   const flipPrev = document.querySelector('#flipPrev');
   const flipNext = document.querySelector('#flipNext');
   const flipPages = [
-    { imageIndex: 8, title: 'Работа 09', left: 'Маленькие истории', text: 'Каждая иллюстрация — отдельный мир, полный деталей, света и настроения.' },
-    { imageIndex: 9, title: 'Работа 10', left: 'Найти своё настроение', text: 'Цвет, композиция и детали складываются в цельную визуальную историю.' },
-    { imageIndex: 10, title: 'Работа 11', left: 'Время для идей', text: 'Авторская графика, которую можно рассматривать и открывать по-новому.' },
-    { imageIndex: 11, title: 'Работа 12', left: 'Маленький мир', text: 'Тёплые детали и образы из творческой подборки Hawiya.' }
+    { imageIndex: 14, title: 'Книжный разворот', left: 'Иллюстрации для книги', text: 'Текст и рисунки на страницах открытой книги.' },
+    { imageIndex: 16, title: 'Книжный разворот', left: 'Свет и детали', text: 'Иллюстрированный разворот с интерьером и книжной полкой.' },
+    { imageIndex: 22, title: 'Книжный разворот', left: 'Вечерняя история', text: 'Разворот с вечерним городом и героиней у окна.' },
+    { imageIndex: 24, title: 'Книжный разворот', left: 'Дом в иллюстрациях', text: 'Интерьер и предметы на страницах иллюстрированной книги.' }
   ];
   let flipIndex = 0;
   let flipping = false;
