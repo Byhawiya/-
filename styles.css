@@ -80,3 +80,14 @@ body{background:radial-gradient(circle at 50% 28%,#fff0e4 0%,#f9dfc9 62%,#f4d0b2
   .gallery-topline,.gallery-bottomline{font-size:8px;letter-spacing:.06em}
   .gallery-finale strong{font-size:clamp(78px,21vw,112px)}
 }
+
+/* Landscape phones: keep complete mockups inside the warm gallery frame. */
+@media (orientation:landscape) and (max-height:600px){
+  .portfolio-showcase{height:680vh}
+  .gallery-stage{top:8svh;height:84svh;min-height:0;border-radius:12px;background:radial-gradient(ellipse at 75% 15%,#ffe4c5 0%,transparent 42%),linear-gradient(135deg,#f7d1ad 0%,#edb17e 58%,#e6a16c 100%)}
+  .gallery-piece,.gallery-piece:nth-child(n){left:calc(50% - min(27vw,210px));width:min(54vw,420px);height:72%;border-radius:8px;background:#f8e4d1}
+  .gallery-piece img{object-fit:contain;border-radius:8px}
+  .gallery-topline,.gallery-bottomline{left:16px;right:16px;font-size:8px;letter-spacing:.07em}
+  .gallery-topline{top:10px}.gallery-bottomline{bottom:10px}
+  .gallery-finale strong{font-size:clamp(64px,18vh,104px)}
+}
