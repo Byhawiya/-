@@ -97,3 +97,10 @@ body{background:radial-gradient(circle at 50% 28%,#fff0e4 0%,#f9dfc9 62%,#f4d0b2
 .notes h2{max-width:430px}
 @media(max-width:900px){.notes{grid-template-columns:minmax(200px,.8fr) minmax(0,1.7fr);gap:22px}}
 @media(max-width:650px){.notes{grid-template-columns:1fr;gap:14px}.notes h2{max-width:none}}
+
+/* Show each work completely and keep its whole frame inside the gallery. */
+.gallery-piece,.gallery-piece:nth-child(n){left:clamp(3%,var(--x),calc(100% - min(42%,520px)));width:min(42%,520px);height:70%;border-radius:12px;background:#fff0e2}
+.gallery-piece img{object-fit:contain;background:#fff0e2;border-radius:inherit}
+@media(max-width:900px){.gallery-piece,.gallery-piece:nth-child(n){left:clamp(3%,var(--x),calc(100% - min(54%,460px)));width:min(54%,460px);height:66%}}
+@media(max-width:650px){.gallery-piece,.gallery-piece:nth-child(n){left:calc((100% - min(78vw,350px))/2);width:min(78vw,350px);height:58%;border-radius:9px}}
+@media (orientation:landscape) and (max-height:600px){.gallery-piece,.gallery-piece:nth-child(n){left:calc((100% - min(54vw,420px))/2);width:min(54vw,420px);height:72%;border-radius:8px}}

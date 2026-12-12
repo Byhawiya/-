@@ -58,7 +58,7 @@ function renderGallery(progress){
     piece.style.visibility=visible?'visible':'hidden';
     if(!visible)return;
     const travel=smoothstep(phase);
-    const y=height*(1.12-travel*1.58);
+    const y=height*(1.12-travel*1.9);
     const drift=height*(Math.sin(index*2.7)*.055)*(travel-.5);
     const edge=smoothstep(phase/.14)*smoothstep((1-phase)/.17);
     const tilt=Math.sin(index*1.8)*3+(travel-.5)*2;
