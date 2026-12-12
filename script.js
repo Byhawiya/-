@@ -7,6 +7,8 @@ const portfolioWorks = [
   ['IMG-20261211-WA0069.jpg','Разворот детской книги'],
   ['IMG-20261211-WA0070(1).jpg','Праздничная упаковка Eid Mubarak'],
   ['IMG-20261211-WA0071(1).jpg','Детская книга с иллюстрациями'],
+  ['IMG-20261211-WA0073(1).jpg','Книжный разворот — игра и велосипед'],
+  ['IMG-20261212-good-deeds-mockup.jpeg','Мотивационный плакат «Корона добрых дел» и наклейки'],
   ['IMG-20261211-WA0075(1).jpg','Разворот книги о Коране'],
   ['IMG-20261211-WA0077(1).jpg','Подарочное оформление Корана'],
   ['IMG-20261211-WA0079(1).jpg','Иллюстрированная детская книга'],
@@ -14,17 +16,16 @@ const portfolioWorks = [
   ['IMG-20261211-WA0083.jpg','Иллюстрации для книги о готовке'],
   ['IMG-20261211-WA0085.jpg','Книжный разворот — семья под звёздами'],
   ['IMG-20261211-WA0086.jpg','Праздничная коробочка Eid Mubarak'],
-  ['IMG-20261211-WA0087.jpg','Книжный разворот о мечети'],
   ['IMG-20261211-WA0089.jpg','Авторские стикерпаки'],
   ['IMG-20261211-WA0091.jpg','Открытки с добрыми пожеланиями'],
-  ['IMG-20261211-WA0093.jpg','Пакет Ramadan Mubarak'],
-  ['IMG-20261211-WA0095.jpg','Подарочный пакет для платков']
+  ['IMG-20261211-WA0093.jpg','Пакет Ramadan Mubarak']
 ];
 const wall=document.querySelector('#gallery-rail');
 const showcase=document.querySelector('#portfolio-showcase');
 const finale=document.querySelector('#gallery-finale');
 const counter=document.querySelector('#gallery-count');
 const portfolioFiles=portfolioWorks.map(([file])=>file);
+counter.textContent=`01 / ${portfolioFiles.length}`;
 const positions=[12,53,32,72,8,47,80,25,61,15,73,39,5,55,30,77,18,65,41];
 const pieces=portfolioFiles.map((file,index)=>{
   const figure=document.createElement('figure');
