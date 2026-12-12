@@ -91,3 +91,9 @@ body{background:radial-gradient(circle at 50% 28%,#fff0e4 0%,#f9dfc9 62%,#f4d0b2
   .gallery-topline{top:10px}.gallery-bottomline{bottom:10px}
   .gallery-finale strong{font-size:clamp(64px,18vh,104px)}
 }
+
+/* Keep the heading and its full message in two balanced columns. */
+.notes{grid-template-columns:minmax(0,.85fr) minmax(0,1.7fr);gap:clamp(24px,4vw,56px)}
+.notes h2{max-width:430px}
+@media(max-width:900px){.notes{grid-template-columns:minmax(200px,.8fr) minmax(0,1.7fr);gap:22px}}
+@media(max-width:650px){.notes{grid-template-columns:1fr;gap:14px}.notes h2{max-width:none}}

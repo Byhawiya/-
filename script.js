@@ -31,7 +31,7 @@ const pieces=portfolioFiles.map((file,index)=>{
   figure.className='gallery-piece';
   figure.style.setProperty('--x',`${positions[index%positions.length]}%`);
   figure.style.setProperty('--size',`${[21,27,18,24,20,26,19][index%7]}%`);
-  figure.innerHTML=`<img src="assets/portfolio/${file}" alt="${portfolioWorks[index][1]}" loading="lazy" decoding="async">`;
+  figure.innerHTML=`<img src="assets/portfolio/${file}" alt="${portfolioWorks[index][1]}" loading="eager" decoding="async">`;
   wall.append(figure);
   return figure;
 });
@@ -49,9 +49,9 @@ function readGalleryProgress(){
 }
 function renderGallery(progress){
   const height=wall.clientHeight;
-  const duration=.12;
+  const duration=.105;
   pieces.forEach((piece,index)=>{
-    const start=-.07+index*.021;
+    const start=-.04+index*.041;
     const phase=(progress-start)/duration;
     const visible=phase>0&&phase<1;
     piece.style.visibility=visible?'visible':'hidden';
@@ -64,10 +64,10 @@ function renderGallery(progress){
     piece.style.opacity=String(edge);
     piece.style.transform=`translate3d(${drift.toFixed(1)}px,${y.toFixed(1)}px,0) rotate(${tilt.toFixed(2)}deg) scale(${(0.94+edge*.06).toFixed(3)})`;
   });
-  const nameOpacity=smoothstep((progress-.85)/.09);
+  const nameOpacity=smoothstep((progress-.82)/.10);
   finale.style.opacity=String(nameOpacity);
   finale.style.transform=`translate(-50%,${((1-nameOpacity)*30).toFixed(1)}px) scale(${(.94+nameOpacity*.06).toFixed(3)})`;
-  counter.textContent=`${String(Math.min(portfolioFiles.length,Math.floor(progress/.82*portfolioFiles.length)+1)).padStart(2,'0')} / ${portfolioFiles.length}`;
+  counter.textContent=`${String(Math.min(portfolioFiles.length,Math.floor(progress/.84*portfolioFiles.length)+1)).padStart(2,'0')} / ${portfolioFiles.length}`;
 }
 function animateGallery(time){
   const elapsed=lastFrame?Math.min(time-lastFrame,64):16;
