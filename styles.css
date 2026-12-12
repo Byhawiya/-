@@ -184,7 +184,7 @@
 }
 
 
-/* Hawiya v7 - mobile polish for the real artist gallery */
+/* Hawiya v7 — mobile polish for the real artist gallery */
 #realPortfolioGrid .work-card { overflow:hidden; transform:translateZ(0); }
 #realPortfolioGrid .work-card img { transition:transform .65s cubic-bezier(.2,.7,.2,1), filter .65s ease; }
 #realPortfolioGrid .work-card:active img { transform:scale(1.055); }
@@ -226,7 +226,7 @@
 .work-card { position: relative; }
 
 
-/* ===== HAWIYA v9: �����⭠� ������ � ஢�묨 ����窠�� ===== */
+/* ===== HAWIYA v9: аккуратная галерея с ровными карточками ===== */
 .portfolio-filters { align-items:center; }
 .portfolio-curation { color:#a17a5a; font:italic 13px var(--serif); margin-left:8px; }
 .portfolio-grid {
@@ -276,7 +276,7 @@
 }
 .portfolio-grid .work-card .work-caption strong { font-size:clamp(15px,1.25vw,19px); }
 .portfolio-grid .work-card.image-preview-mode::after {
-  content:'����-�ॢ�� � ������� DOWNLOAD-IMAGES.bat';
+  content:'Демо-превью · запустите DOWNLOAD-IMAGES.bat';
   position:absolute;left:9px;right:9px;top:9px;z-index:3;
   padding:5px 8px;border-radius:20px;background:rgba(255,247,235,.92);
   color:#805336;font:10px/1.3 var(--sans);text-align:center;
@@ -291,7 +291,7 @@
 }
 .load-more-works:hover { transform:translateY(-3px);box-shadow:0 13px 26px rgba(107,67,41,.14); }
 .load-more-works[hidden] { display:none; }
-.load-more-works::after { content:''; font:18px var(--sans); }
+.load-more-works::after { content:'↓'; font:18px var(--sans); }
 .portfolio-note { max-width:620px; }
 @media (max-width:1050px) {
   .portfolio-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
@@ -314,7 +314,7 @@
 }
 
 
-/* HAWIYA v10 - gallery rhythm: perfectly aligned cards, full artwork visible, gentle row reveal */
+/* HAWIYA v10 — gallery rhythm: perfectly aligned cards, full artwork visible, gentle row reveal */
 #realPortfolioGrid { align-items:stretch; }
 #realPortfolioGrid .work-card { display:block; position:relative; aspect-ratio:4/5; transform-origin:50% 70%; }
 #realPortfolioGrid .work-card img { object-fit:contain; padding:8px; background:linear-gradient(145deg,#fff5e8,#f2dfca); }
@@ -360,7 +360,7 @@
 @media(max-width:420px){.features-photo img{height:245px}.features-photo-note{right:-5px;bottom:14px;font-size:13px;padding:10px 14px}.feature-point{grid-template-columns:43px 1fr;padding:12px;gap:11px}.feature-icon{width:40px;height:40px;font-size:20px}.feature-point h3{font-size:18px}.feature-point p{font-size:12px}}
 
 
-/* HAWIYA V15 - real artwork frames in the hero and editorial sections */
+/* HAWIYA V15 — real artwork frames in the hero and editorial sections */
 .hero-artwork-frame,.about-artwork-frame,.principles-artwork-frame,.contact-artwork-frame{position:absolute;z-index:4;margin:0;padding:9px;background:#fff9ef;border:1px solid #e4c9ad;box-shadow:0 18px 34px rgba(79,48,30,.22);}
 .hero-artwork-frame{right:7%;bottom:8%;width:35%;max-width:230px;transform:rotate(5deg);animation:artworkFloat 6s ease-in-out infinite;}
 .hero-artwork-frame img,.about-artwork-frame img,.principles-artwork-frame img,.contact-artwork-frame img{display:block;width:100%;height:100%;object-fit:contain;background:#f4e3d1;}
@@ -406,7 +406,7 @@
 @media(prefers-reduced-motion:reduce){#realPortfolioGrid .work-card::before{display:none;}}
 
 
-/* V16 - artwork is visible immediately, with a scroll-led opening gallery. */
+/* V16 — artwork is visible immediately, with a scroll-led opening gallery. */
 .hero-art > .hero-scene-photo {
   width:100%; height:clamp(390px,42vw,560px); object-fit:cover; object-position:center;
   border-radius:44% 44% 22px 22px/25% 25% 22px 22px; background:#ead7c2;
@@ -439,13 +439,13 @@
 @keyframes loaderFailsafe{to{opacity:0;visibility:hidden;pointer-events:none}}
 
 
-/* HAWIYA v18 - visible image fallback and honest asset status */
+/* HAWIYA v18 — visible image fallback and honest asset status */
 .portfolio-asset-notice{margin:0 auto 18px;max-width:900px;padding:12px 16px;border:1px solid #d5b18f;border-radius:14px;background:#fff2e1;color:#765039;font:13px/1.55 var(--sans);text-align:center}
 .portfolio-asset-notice[hidden]{display:none!important}
 .image-unavailable{position:relative;min-height:120px;background:linear-gradient(145deg,#f6e8d7,#ead2ba)!important}
-.image-unavailable::after{content:'����ࠦ���� �� ����㧨����';position:absolute;inset:auto 10px 10px;padding:7px 10px;border-radius:999px;background:rgba(255,247,235,.95);color:#805336;font:11px/1.35 var(--sans);text-align:center}
+.image-unavailable::after{content:'Изображение не загрузилось';position:absolute;inset:auto 10px 10px;padding:7px 10px;border-radius:999px;background:rgba(255,247,235,.95);color:#805336;font:11px/1.35 var(--sans);text-align:center}
 .image-preview-mode:not(.work-card):not(.archive-card){position:relative}
-.image-preview-mode:not(.work-card):not(.archive-card)::after{content:'����-�ॢ��';position:absolute;z-index:4;right:8px;bottom:8px;padding:4px 8px;border-radius:999px;background:rgba(255,247,235,.93);color:#805336;font:9px/1.25 var(--sans);letter-spacing:.04em;pointer-events:none}
+.image-preview-mode:not(.work-card):not(.archive-card)::after{content:'демо-превью';position:absolute;z-index:4;right:8px;bottom:8px;padding:4px 8px;border-radius:999px;background:rgba(255,247,235,.93);color:#805336;font:9px/1.25 var(--sans);letter-spacing:.04em;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.portfolio-asset-notice{transition:none}}
 .image-unavailable img{opacity:0!important}
 .service-art img,.book-object img,.opening-art-image img,.archive-card-image img {
@@ -550,7 +550,7 @@
   .tunnel-card,.tunnel-caption { transition:none; }
 }
 
-/* HAWIYA v24: ⥬���᪨� ���ࠧ���� ����䮫�� */
+/* HAWIYA v24: тематические подразделы портфолио */
 .portfolio-category-nav{position:sticky;top:78px;z-index:12;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:1080px;margin:0 auto 72px;padding:8px;border:1px solid #d9b99a;border-radius:20px;background:rgba(255,245,232,.88);box-shadow:0 12px 30px rgba(104,65,41,.08);backdrop-filter:blur(14px)}
 .portfolio-category-nav a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 12px;border-radius:14px;color:#744a32;text-decoration:none;font:14px var(--serif);text-align:center;transition:background .25s,color .25s,transform .25s}
 .portfolio-category-nav a:hover,.portfolio-category-nav a:focus-visible{background:#865335;color:#fff4e8;transform:translateY(-2px);outline:none}
@@ -577,7 +577,7 @@
 @media(max-width:980px){.portfolio-category-nav{top:70px;grid-template-columns:repeat(2,1fr);margin-bottom:58px}.portfolio-category{scroll-margin-top:190px}.portfolio-category-grid,.portfolio-category:nth-of-type(even) .portfolio-category-grid{grid-template-columns:1.25fr 1fr;grid-template-rows:repeat(3,minmax(200px,255px))}.portfolio-category-grid .category-work-featured,.portfolio-category:nth-of-type(even) .category-work-featured{grid-column:1;grid-row:1 / 3}.portfolio-category-grid .category-work:nth-child(4){grid-column:1}.portfolio-category-grid .category-work:nth-child(5){grid-column:2}.portfolio-category-heading{grid-template-columns:1fr;gap:12px}.portfolio-category:nth-of-type(even) .portfolio-category-heading>div{order:initial;text-align:left;padding-left:68px;padding-right:0}.portfolio-category:nth-of-type(even) .portfolio-category-heading>p{order:initial}.portfolio-category:nth-of-type(even) .portfolio-category-number{left:0;right:auto}}
 @media(max-width:620px){.portfolio-category-nav{position:relative;top:auto;grid-template-columns:1fr;gap:4px;margin-bottom:50px;padding:6px}.portfolio-category-nav a{min-height:42px;justify-content:flex-start;padding-left:18px}.portfolio-category{scroll-margin-top:80px;margin-bottom:74px}.portfolio-category-heading>div,.portfolio-category:nth-of-type(even) .portfolio-category-heading>div{padding-left:56px}.portfolio-category-number,.portfolio-category:nth-of-type(even) .portfolio-category-number{width:42px;height:42px}.portfolio-category-heading h3{font-size:35px}.portfolio-category-heading>p{font-size:15px}.portfolio-category-grid,.portfolio-category:nth-of-type(even) .portfolio-category-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:300px repeat(2,180px);grid-auto-rows:180px;gap:10px}.portfolio-category-grid .category-work-featured,.portfolio-category:nth-of-type(even) .portfolio-category-grid .category-work-featured{grid-column:1 / 3;grid-row:1}.portfolio-category-grid .category-work:nth-child(4),.portfolio-category-grid .category-work:nth-child(5){grid-column:auto}.portfolio-category-grid .work-caption{min-height:72px;padding:31px 11px 10px}.portfolio-category-grid .work-caption strong{font-size:15px}.portfolio-category-grid .work-caption small{font-size:8px}}
 
-/* ���񬭠� ������ ��� ࠡ�� */
+/* Объёмная галерея всех работ */
 #realPortfolioGrid{perspective:1100px;perspective-origin:50% 30%;transform-style:preserve-3d;padding:clamp(12px,2vw,28px);border:1px solid #dfc5aa;border-radius:28px;background:radial-gradient(ellipse at 50% 5%,#fff8ed 0%,#f2dfca 62%,#eacfb3 100%);box-shadow:inset 0 2px 25px #fff9ee,0 26px 50px #7046271a}
 #realPortfolioGrid .work-card{--tilt-x:0deg;--tilt-y:0deg;--light-x:50%;--light-y:20%;transform-style:preserve-3d;backface-visibility:hidden;opacity:0;transform:translate3d(0,72px,-190px) rotateX(18deg) rotateY(-7deg);transition:transform .75s cubic-bezier(.18,.75,.2,1),opacity .7s ease,box-shadow .45s ease;transition-delay:calc(var(--card-order,0) * 40ms);box-shadow:10px 20px 28px #69432933,-2px -2px 8px #fff9ed}
 #realPortfolioGrid .work-card:nth-child(even){transform:translate3d(0,72px,-190px) rotateX(18deg) rotateY(7deg)}
@@ -609,4 +609,3 @@
   .service-grid .service-info { padding:16px 12px 0; }
 }
 .case-study-grid[hidden]{display:none!important}
-
