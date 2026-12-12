@@ -61,8 +61,11 @@
 .notes-flower{background-image:url('assets/book.svg')}
 
 /* Phone layout refinements: clear hero copy and larger, centered gallery images. */
+html{color-scheme:only light}
+body{background:radial-gradient(circle at 50% 28%,#fff0e4 0%,#f9dfc9 62%,#f4d0b2 100%)}
 @media(max-width:650px){
-  .hero{height:min(620px,88svh);min-height:500px;background-position:68% center}
+  .hero{height:min(620px,88svh);min-height:500px;background-size:auto 112%;background-position:68% center}
+  .about{background:linear-gradient(180deg,#f9dfc9 0%,#f7d8bd 100%)}
   .hero:before{background:linear-gradient(90deg,rgba(249,226,205,.97) 0%,rgba(249,226,205,.88) 48%,rgba(249,226,205,.24) 100%)}
   .hero-content{max-width:min(86vw,330px);margin-left:20px}
   .hero h1{font-size:clamp(48px,10.8vw,62px);line-height:.91;letter-spacing:-.05em}
